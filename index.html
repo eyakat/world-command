@@ -1,20 +1,185 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#09171e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="mark.svg"><title>WORLD COMMAND · Игровой центр</title>
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#09171e;color:#ecf6f5;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}h1,h2,h3,p{margin:0}p{line-height:1.55;color:#afc5c9}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{position:relative;z-index:2;background:#0b1b23e8;border-bottom:1px solid #32484e}.nav{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:18px}.brand{display:flex;align-items:center;gap:12px;letter-spacing:.12em;font-weight:800;font-size:14px}.brand img{width:39px;height:39px}.nav-links{display:flex;gap:24px;color:#bfd3d5;font-size:14px}.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 21px;border:1px solid #486a70;border-radius:7px;font-weight:700;white-space:nowrap;cursor:pointer;background:#10242b;color:#e5f5f4}.pill.primary{background:#93e6d5;color:#0a2828;border-color:#a6f4e4}.pill:hover{filter:brightness(1.12)}.hero{position:relative;min-height:540px;display:grid;align-items:center;isolation:isolate;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:url('atlas.webp') center/cover;z-index:-2}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#09171ef9,#09171ecc 46%,#09171e25 80%),linear-gradient(0deg,#09171e 0%,transparent 45%);z-index:-1}.hero-content{padding:76px 0 100px;max-width:680px}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9bd9ce;font-weight:700;display:flex;align-items:center;gap:10px}.tag:before{content:"";width:26px;height:2px;background:#93e6d5}.hero h1{font-size:clamp(48px,10vw,112px);line-height:.86;letter-spacing:-.055em;margin:24px 0 24px;font-weight:850}.hero h1 span{color:#a6eee1}.lead{font-size:clamp(16px,2.2vw,20px);max-width:490px;color:#d3e6e5}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.note{font-size:13px;margin-top:17px;color:#a2c0bf}.section{padding:43px 0}.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:22px}.heading h2{font-size:clamp(25px,4vw,38px);letter-spacing:-.03em}.heading p{max-width:460px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#10242b;border:1px solid #314950;border-radius:10px;padding:23px;display:flex;flex-direction:column;gap:12px}.card h3{font-size:20px}.card .pill{align-self:flex-start;margin-top:6px}.chip{color:#a0e2d7;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.install{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.steps{padding:20px;background:#10242b;border:1px solid #314950;border-radius:10px}.steps strong{display:block;font-size:19px;margin-bottom:11px}.steps ol{margin:0;padding-left:21px;color:#cde0e0;line-height:1.6}.steps li{margin:5px 0}.info{border:1px solid #345359;background:#122a30;border-radius:10px;padding:18px;margin-top:15px}.help{display:grid;grid-template-columns:1fr 1fr;gap:14px}.help article{border-top:1px solid #345158;padding:18px 0}.help h3{font-size:17px;margin-bottom:8px}.bottom{border-top:1px solid #2e4650;color:#93b0b4;font-size:13px;padding:25px 0 calc(25px + env(safe-area-inset-bottom))}.bottom .wrap{display:flex;justify-content:space-between;gap:10px}.fine{font-size:12px}.vis{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
-@media(max-width:680px){.wrap{width:calc(100% - 28px)}.nav{min-height:62px}.nav-links{display:none}.hero{min-height:490px}.hero-content{padding:50px 0 64px}.hero:after{background:linear-gradient(90deg,#09171ef4,#09171e9c),linear-gradient(0deg,#09171e,transparent 40%)}.cards,.help,.install{grid-template-columns:1fr}.section{padding:28px 0}.heading{display:block}.heading p{margin-top:7px}.pill{padding:13px 16px}.actions .pill{flex:1}.bottom .wrap{display:block}.card{padding:18px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body>
-<header class="top"><div class="wrap nav"><a class="brand" href="./"><img src="mark.svg" alt=""> WORLD<br>COMMAND</a><nav class="nav-links"><a href="#modes">Режимы</a><a href="#install">Установка</a><a href="#guide">Помощь</a></nav><a class="pill primary" href="play.html?v=1">Играть</a></div></header>
-<main><section class="hero"><div class="wrap"><div class="hero-content"><div class="tag">Стратегия в реальном времени</div><h1>WORLD<br><span>COMMAND</span></h1><p class="lead">Создай своё государство. Развивай экономику и города, управляй картой архипелага и соревнуйся с другими игроками.</p><div class="actions"><a class="pill primary" href="play.html?v=1">▶ Начать игру</a><a class="pill" href="#install">Установить на телефон</a></div><p class="note">Бесплатно · iPhone / Android / ПК · Без обязательной регистрации</p></div></div></section>
-<section class="wrap section" id="modes"><div class="heading"><h2>Выбери свой режим</h2><p>Твой прогресс сохраняется в браузере этого устройства.</p></div><div class="cards">
-<article class="card"><span class="chip">На этом сайте</span><h3>Одиночная игра</h3><p>Кампания, песочница с собственным бюджетом и интерактивное обучение. Доступна автономно после первой полной загрузки.</p><a class="pill primary" href="play.html?v=1">Играть одному</a></article>
-<article class="card"><span class="chip">Действующий сервер</span><h3>Общий мир</h3><p>Один существующий мир, сезон 72 часа и до 20 мест. Откроется публичный онлайн-клиент; сохранения прежнего мира остаются там.</p><a class="pill" href="https://world-command-archipelago.fancywolf131073.chatgpt.site/">Открыть онлайн →</a></article></div></section>
-<section class="wrap section" id="install"><div class="heading"><h2>Установка на устройство</h2><p>Не нужно искать APK или IPA. Браузерная версия запускается с главного экрана.</p></div><div class="install">
-<article class="steps"><strong>iPhone / iPad</strong><ol><li>Открой <a href="play.html?v=1"><u>игру</u></a> в Safari.</li><li>Нажми «Поделиться» (квадрат со стрелкой).</li><li>Выбери «На экран Домой» → «Добавить».</li><li>Запусти ярлык и поверни телефон горизонтально.</li></ol></article>
-<article class="steps"><strong>Android</strong><ol><li>Открой <a href="play.html?v=1"><u>игру</u></a> в Chrome.</li><li>Нажми меню ⋮.</li><li>«Установить приложение» или «Добавить на главный экран».</li><li>Запусти ярлык в горизонтальном режиме.</li></ol></article>
-<article class="steps"><strong>Windows / Mac</strong><ol><li>Открой <a href="play.html?v=1"><u>игру</u></a> в браузере.</li><li>Нажми «Играть».</li><li>Выбери режим. При желании нажми F11 для полного экрана.</li></ol></article></div>
-<div class="info"><b>Важно:</b> для общего мира запускай именно его отдельный публичный адрес. Сохранения локальной кампании не переносятся между браузерами или адресами. Не очищай данные сайта, если хочешь сохранить прогресс.</div></section>
-<section class="wrap section" id="guide"><div class="heading"><h2>Первый запуск</h2></div><div class="help"><article><h3>01 · Начать</h3><p>Нажми «Играть» → «Обучение». Игра проведёт через первые шаги. Для свободного эксперимента выбери «Песочница».</p></article><article><h3>02 · Управление</h3><p>Перетаскивай карту одним пальцем, меняй масштаб двумя. Тап по объекту открывает его нижнее меню; настройки — по шестерёнке.</p></article><article><h3>03 · Сохранение</h3><p>Одиночная игра сохраняется в браузере. Для общего мира используй тот же браузер и адрес, где был создан профиль.</p></article><article><h3>04 · Если не открывается</h3><p>Открой ссылку в Safari или Chrome, а не во встроенном окне мессенджера. При первой загрузке нужен интернет. Android APK и iOS IPA не входят в эту версию.</p></article></div></section>
-</main><footer class="bottom"><div class="wrap"><span>WORLD COMMAND · Игровой центр</span><span>Оригинальный вымышленный мир · Web Edition</span></div></footer>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></body></html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a151b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="WORLD COMMAND — выбери устройство и начни игру.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="icon" href="./mark.svg">
+  <title>WORLD COMMAND · Играть</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box}
+    :root{color-scheme:dark;--bg:#0a151b;--ink:#eef8f7;--muted:#adbec5;--mint:#acf2e1;--line:#49666b;--panel:#101f27}
+    html,body{min-height:100%;margin:0}
+    body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+    a{color:inherit;text-decoration:none}
+    button,a{-webkit-tap-highlight-color:transparent}
+    button{font:inherit}
+    a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+    .stage{min-height:100vh;min-height:100svh;position:relative;isolation:isolate;display:flex;flex-direction:column;background:#0a151b}
+    .stage::before,.stage::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+    .stage::before{background:url("./atlas.webp") center 48%/cover no-repeat;opacity:.72}
+    .stage::after{background:linear-gradient(90deg,#08151bf0 4%,#0a1922bc 45%,#0b18286d 100%),linear-gradient(0deg,#08151b 1%,transparent 55%);mix-blend-mode:normal}
+    .content{width:min(1220px,100%);padding-inline:max(24px,env(safe-area-inset-left),env(safe-area-inset-right));margin:0 auto}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:max(24px,env(safe-area-inset-top));padding-bottom:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:13px;line-height:1.05;font-weight:850;letter-spacing:.15em}
+    .brand img{display:block;width:41px;height:41px}
+    .status{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.14em;font-weight:750;color:#c1d5d5;text-transform:uppercase;white-space:nowrap}
+    .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px #91e2c8}
+    .rule{height:1px;background:linear-gradient(90deg,#668b8a92,#5d7a7928)}
+    main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(335px,470px);gap:clamp(30px,7vw,100px);align-items:center;padding-block:clamp(25px,8vh,100px)}
+    h1,h2,p{margin:0}
+    .eyebrow{display:flex;align-items:center;gap:9px;color:var(--mint);font:700 11px/1.3 system-ui;letter-spacing:.14em;text-transform:uppercase}
+    .eyebrow::before{content:"";width:26px;height:1px;background:var(--mint)}
+    h1{font-weight:900;line-height:.88;font-size:clamp(50px,7.6vw,100px);letter-spacing:-.065em;margin:24px 0 20px;text-wrap:balance}
+    h1 span{display:block;color:var(--mint)}
+    .lead{font-size:clamp(15px,1.5vw,19px);line-height:1.5;max-width:390px;color:#d5e4e6}
+    .facts{display:flex;flex-wrap:wrap;gap:7px 11px;color:#b4c5c7;font-size:11px;line-height:1.35;margin-top:23px;letter-spacing:.035em}
+    .facts span+span::before{content:"·";margin-right:11px;color:var(--mint)}
+    .launch{background:linear-gradient(155deg,#15282fea,#0c1921fc);border:1px solid #68878a75;box-shadow:0 22px 80px #0006;border-radius:14px;padding:clamp(18px,3vw,30px)}
+    .step{display:flex;align-items:baseline;gap:10px;margin-bottom:13px}
+    .num{font:700 11px/1 monospace;color:var(--mint);letter-spacing:.1em}
+    .step h2{font-size:clamp(18px,2vw,23px);letter-spacing:-.035em;font-weight:760;line-height:1.15}
+    .devices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .device{display:grid;place-items:center;gap:6px;padding:11px 4px;min-height:77px;border:1px solid #516e7566;background:#1b2e35;color:#c8d9dc;border-radius:8px;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s;font-size:13px;font-weight:700}
+    .device svg{width:25px;height:25px;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .device[aria-pressed="true"]{background:#abf2e115;color:var(--mint);border-color:var(--mint);box-shadow:inset 0 -2px 0 var(--mint)}
+    .device:hover{border-color:#c7eeeb;color:#def7f4}
+    .play{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px;padding:17px 20px;min-height:58px;background:var(--mint);color:#092722;border:1px solid #c3faeb;border-radius:8px;font-size:18px;font-weight:850;letter-spacing:-.01em;box-shadow:0 9px 26px #74d5bc23}
+    .play:hover{background:#cafded}
+    .play svg{height:20px;width:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .under{font-size:11px;color:#bed4d5;text-align:center;margin:7px 0 16px}
+    .instruction{padding-top:16px;border-top:1px solid #607d794d;display:grid;gap:6px}
+    .instruction strong{font-size:13px;color:var(--ink)}
+    .instruction p{font-size:12px;line-height:1.5;color:var(--muted)}
+    .world{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #607d794d;margin-top:15px;padding-top:14px;color:#d8e9e9}
+    .world b{font-size:13px;font-weight:740}
+    .world small{display:block;line-height:1.3;font-size:10px;color:var(--muted);margin-top:3px}
+    .world span{font-size:12px;font-weight:720;white-space:nowrap;color:var(--mint)}
+    .world:hover span{text-decoration:underline}
+    .bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;padding-bottom:max(20px,env(safe-area-inset-bottom));color:#8da6ac;font-size:10px;letter-spacing:.045em}
+    @media(max-width:720px){
+      .content{padding-inline:max(16px,env(safe-area-inset-left),env(safe-area-inset-right))}
+      .top{padding-top:max(15px,env(safe-area-inset-top));padding-bottom:13px}
+      .brand img{width:32px;height:32px}
+      main{display:block;padding-block:24px}
+      .copy{margin-bottom:22px}
+      h1{font-size:clamp(44px,12.8vw,76px);margin:11px 0 10px;line-height:.91}
+      .eyebrow{font-size:10px}
+      .lead{font-size:13px;line-height:1.38;max-width:330px}
+      .facts{display:none}
+      .launch{padding:16px;border-radius:11px}
+      .step{margin-bottom:10px}
+      .device{min-height:66px;gap:4px;padding:7px 4px}
+      .device svg{width:22px;height:22px}
+      .play{min-height:52px;padding:13px 15px;margin-top:11px}
+      .under{margin-bottom:12px}
+      .instruction{padding-top:12px}
+      .world{margin-top:12px;padding-top:12px}
+      .stage::after{background:linear-gradient(100deg,#08151bf0,#0b182da2),linear-gradient(0deg,#08151b 1%,transparent 50%)}
+      .bottom{font-size:9px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+    }
+    /* Short landscape screens keep both the platform selector and Play
+       in the opening viewport; instructions remain directly beneath. */
+    @media(orientation:landscape) and (max-height:520px) and (min-width:540px){
+      .content{padding-inline:max(16px,env(safe-area-inset-left),env(safe-area-inset-right))}
+      .top{padding-top:max(7px,env(safe-area-inset-top));padding-bottom:7px}
+      .brand img{width:28px;height:28px}
+      .brand{font-size:11px}
+      main{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:18px;padding-block:10px;align-items:center}
+      .copy{margin:0}
+      h1{font-size:clamp(34px,5.85vw,60px);margin:12px 0 10px}
+      .lead{font-size:12px;max-width:280px}
+      .facts{display:none}
+      .launch{padding:12px;border-radius:10px}
+      .step{margin-bottom:7px}
+      .step h2{font-size:17px}
+      .devices{gap:5px}
+      .device{min-height:45px;display:flex;justify-content:center;gap:5px;padding:6px;font-size:12px}
+      .device svg{width:18px;height:18px}
+      .play{margin-top:8px;padding:10px 13px;min-height:43px;font-size:16px}
+      .under{margin:5px 0 8px;font-size:10px}
+      .instruction{padding-top:8px;gap:3px}
+      .instruction strong{font-size:12px}
+      .instruction p{font-size:11px}
+      .world{margin-top:8px;padding-top:8px}
+      .world b{font-size:11px}
+      .world small{font-size:9px}
+      .bottom{padding-top:6px;padding-bottom:max(7px,env(safe-area-inset-bottom));font-size:9px}
+    }
+    @media(max-width:360px){.content{padding-inline:max(12px,env(safe-area-inset-left),env(safe-area-inset-right))}.top .status{font-size:9px}.launch{padding:12px}.device{font-size:12px}.bottom span:last-child{display:none}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <header class="content top">
+      <a class="brand" href="./" aria-label="WORLD COMMAND — главная">
+        <img src="./mark.svg" alt="" width="41" height="41">
+        <span>WORLD<br>COMMAND</span>
+      </a>
+      <div class="status">WEB EDITION</div>
+    </header>
+    <div class="content"><div class="rule"></div></div>
+    <main class="content">
+      <section class="copy" aria-label="Об игре">
+        <p class="eyebrow">Стратегия в реальном времени</p>
+        <h1>WORLD<span>COMMAND</span></h1>
+        <p class="lead">Свой мир. Свои города. Свой путь развития.</p>
+        <div class="facts"><span>Бесплатно</span><span>Без регистрации</span><span>В браузере</span></div>
+      </section>
+      <section class="launch" aria-labelledby="choose">
+        <div class="step"><span class="num">01</span><h2 id="choose">Выбери устройство</h2></div>
+        <div class="devices" role="group" aria-label="Устройство">
+          <button class="device" type="button" data-device="iphone" aria-pressed="false">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6.1" y="2.2" width="11.8" height="19.6" rx="2.4"/><path d="M10.1 4h3.8m-3.6 15.7h3.4"/></svg><span>iPhone</span>
+          </button>
+          <button class="device" type="button" data-device="android" aria-pressed="false">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5.7" y="2.2" width="12.6" height="19.6" rx="1.8"/><path d="M8 5.2h8M10.4 19h3.2"/><circle cx="12" cy="3.8" r=".2"/></svg><span>Android</span>
+          </button>
+          <button class="device" type="button" data-device="pc" aria-pressed="true">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.2" y="3.2" width="19.6" height="13.1" rx="1.7"/><path d="M12 16.5v4m-4 0h8M3.4 13h17.2"/></svg><span>ПК</span>
+          </button>
+        </div>
+        <a class="play" id="play" href="./play.html?v=1"><span>Играть</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <p class="under">Сразу откроется игра · Бесплатно</p>
+        <div class="instruction" aria-live="polite" aria-atomic="true">
+          <strong id="device-title">ПК / Ноутбук</strong>
+          <p id="device-tip">Открой игру в браузере. Нажми F11, если хочешь полноэкранный режим.</p>
+        </div>
+        <a class="world" href="https://world-command-archipelago.fancywolf131073.chatgpt.site/"><div><b>Общий мир</b><small>Отдельный онлайн-клиент · прогресс сервера</small></div><span>Открыть →</span></a>
+      </section>
+    </main>
+    <footer class="content bottom"><span>WORLD COMMAND · Вымышленный мир</span><span>iPhone / Android / ПК</span></footer>
+  </div>
+  <script>
+    (function () {
+      const options = {
+        iphone: {title:'iPhone / iPad', tip:'Открой игру в Safari. Для ярлыка: «Поделиться» → «На экран Домой». Поверни экран горизонтально.'},
+        android: {title:'Android', tip:'Открой игру в Chrome. Для ярлыка: меню ⋮ → «Установить приложение» или «На главный экран». Поверни экран.'},
+        pc: {title:'ПК / Ноутбук', tip:'Открой игру в браузере. Нажми F11, если хочешь полноэкранный режим.'}
+      };
+      const buttons = Array.from(document.querySelectorAll('[data-device]'));
+      const title = document.getElementById('device-title');
+      const tip = document.getElementById('device-tip');
+      function choose(device, remember) {
+        if (!Object.prototype.hasOwnProperty.call(options, device)) device = 'pc';
+        buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.device === device)));
+        title.textContent = options[device].title;
+        tip.textContent = options[device].tip;
+        if (remember) {try {localStorage.setItem('wc-launch-device', device)} catch (_) {}}
+      }
+      buttons.forEach(button => button.addEventListener('click', () => choose(button.dataset.device, true)));
+      const ua = navigator.userAgent;
+      let current = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'iphone' : /Android/i.test(ua) ? 'android' : 'pc';
+      try {const saved=localStorage.getItem('wc-launch-device');if (Object.prototype.hasOwnProperty.call(options,saved)) current=saved} catch (_) {}
+      choose(current, false);
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+    })();
+  </script>
+</body>
+</html>
